@@ -1,4 +1,4 @@
-# Sitio estático de Maeve Corryn (GitHub Pages)
+# El Corazón de Maeve Corryn (GitHub Pages)
 Pasos rápidos:
 1. Crea el repo `tuusuario.github.io` y sube el contenido de esta carpeta (archivos y subcarpetas).
 2. Edita `index.html` para cambiar emails, enlaces a tienda/newsletter y el ISBN.
